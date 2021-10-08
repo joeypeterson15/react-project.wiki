@@ -5,10 +5,9 @@ NapCamp, a HipCamp.com clone, is a web based application that allows users to fi
 ## 1. Login, logout, demo and signup
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like tasks and lists).
-* Non registered users can't access main page or use main page features (like tasks and lists).
-* Logged in users are directed to their profile page which displays their tasks and lists.
-* Logged out users are directed to a log out page.
+* Users can't book any spots without logging in.
+* Logged in users are directed to the same layout page as non logged in users.
+* Logged out users are directed to the same home layout page with their booking priveleges revoked.
 
 ## 2. Spots
 * Users can look at different spots based on category and location and price. 
