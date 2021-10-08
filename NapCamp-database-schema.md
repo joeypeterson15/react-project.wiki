@@ -49,8 +49,8 @@
   <td>int
   <td>not null, primary key
   <tr>
-  <td>name
-  <td>string
+  <td>bookdate
+  <td>date
   <td>not null
   <tr>
   <td>userId
@@ -79,25 +79,25 @@
   <td>int
   <td>not null, primary key
   <tr>
-  <td>taskContent
+  <td>location
   <td>string
   <td>not null
   <tr>
-  <td>due
-  <td>datetime
+  <td>category
+  <td>string
   <td>
   <tr>
-  <td>listId
+  <td>price-range
   <td>integer
   <td>not null, references lists
   <tr>
-  <td>completed
-  <td>boolean
+  <td>imageUrl
+  <td>string
   <td>not null
   <tr>
-  <td>isDeleted
-  <td>boolean
-  <td>not null
+  <td>bookId
+  <td>int
+  <td>
   <tr>
   <td>created_at
   <td>timestamp
