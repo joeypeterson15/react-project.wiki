@@ -57,6 +57,10 @@
   <td>date
   <td>not null
   <tr>
+  <td>isCompleted
+  <td>boolean
+  <td>not null
+  <tr>
   <td>userId
   <td>integer
   <td>not null, references users
