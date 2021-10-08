@@ -49,7 +49,11 @@
   <td>int
   <td>not null, primary key
   <tr>
-  <td>bookdate
+  <td>bookstart
+  <td>date
+  <td>not null
+  <tr>
+  <td>bookend
   <td>date
   <td>not null
   <tr>
