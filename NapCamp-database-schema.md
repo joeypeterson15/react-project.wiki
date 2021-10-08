@@ -89,7 +89,7 @@
   <tr>
   <td>price-range
   <td>integer
-  <td>not null, references lists
+  <td>not null
   <tr>
   <td>imageUrl
   <td>string
@@ -97,7 +97,7 @@
   <tr>
   <td>bookId
   <td>int
-  <td>
+  <td>references BookingsId
   <tr>
   <td>created_at
   <td>timestamp
