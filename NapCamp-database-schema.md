@@ -137,6 +137,10 @@
   <td>int
   <td>not null, references spots.id
   <tr>
+  <td>userId
+  <td>int
+  <td>not null, references users.id
+  <tr>
   <td>created_at
   <td>timestamp
   <td>
